@@ -1,0 +1,6 @@
+{
+  "name": "Apex Esports",
+  "description": "Monochrome Esports Portfolio, Record Tracker, and Tournament Management Platform",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
